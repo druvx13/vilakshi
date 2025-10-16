@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vilaakshi Mantra | Sacred Sanskrit Chant</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        @font-face {
+            font-family: 'Sanskrit2003';
+            src: url('https://raw.githubusercontent.com/druvx13/Rahu/9b695250d06e7e8c123373f21dcc4f1d87646d9b/mantra/fonts/Sanskrit2003%20-%2021.10.2014_1.ttf') format('truetype');
+            font-weight: normal;
+            font-style: normal;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0c0e1d 0%, #1a1c2f 100%);
+            color: #f5f0e6;
+            min-height: 100vh;
+            font-family: 'Cormorant Garamond', serif;
+            overflow-x: hidden;
+            position: relative;
+        }
+
+        body::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: 
+                radial-gradient(circle at 10% 20%, rgba(106, 48, 128, 0.15) 0%, transparent 20%),
+                radial-gradient(circle at 90% 80%, rgba(128, 48, 106, 0.15) 0%, transparent 20%);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem;
+            position: relative;
+            z-index: 2;
+        }
+
+        header {
+            text-align: center;
+            padding: 2rem 0;
+            margin-bottom: 2rem;
+            position: relative;
+        }
+
+        .title {
+            font-family: 'Playfair Display', serif;
+            font-size: 3.5rem;
+            font-weight: 700;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 1.5rem;
+            background: linear-gradient(to right, #e6d3a7, #f5f0e6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 0 20px rgba(230, 211, 167, 0.3);
+            position: relative;
+        }
+
+        .divider {
+            width: 150px;
+            height: 3px;
+            background: linear-gradient(to right, transparent, #e6d3a7, transparent);
+            margin: 0 auto;
+            border-radius: 2px;
+        }
+
+        .mantra-section, .dhyana-section {
+            background: rgba(18, 20, 36, 0.7);
+            border: 1px solid rgba(139, 115, 85, 0.3);
+            border-radius: 12px;
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .mantra-section::before, .dhyana-section::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(to right, #8b7355, #e6d3a7, #8b7355);
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.2rem;
+            text-align: center;
+            margin-bottom: 2rem;
+            color: #e6d3a7;
+            letter-spacing: 2px;
+        }
+
+        .sanskrit-text {
+            font-family: 'Sanskrit2003', serif;
+            font-size: 2.8rem;
+            line-height: 1.6;
+            text-align: center;
+            margin: 1.5rem 0;
+            color: #f5f0e6;
+            text-shadow: 0 0 15px rgba(230, 211, 167, 0.4);
+        }
+
+        .transliteration {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.4rem;
+            font-style: italic;
+            text-align: center;
+            margin: 1.5rem 0;
+            color: #c9b99a;
+            line-height: 1.8;
+        }
+
+        .ornament {
+            text-align: center;
+            margin: 2rem 0;
+            font-size: 2.5rem;
+            color: #8b7355;
+            opacity: 0.7;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem 0;
+            color: #8b7355;
+            font-size: 1.1rem;
+            font-style: italic;
+        }
+
+        .floating-particles {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .particle {
+            position: absolute;
+            background: rgba(230, 211, 167, 0.5);
+            border-radius: 50%;
+            animation: float 15s infinite linear;
+        }
+
+        @keyframes float {
+            0% {
+                transform: translateY(0) translateX(0) rotate(0deg);
+                opacity: 0;
+            }
+            10% {
+                opacity: 0.7;
+            }
+            90% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translateY(-100vh) translateX(100px) rotate(360deg);
+                opacity: 0;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .title {
+                font-size: 2.5rem;
+            }
+            
+            .sanskrit-text {
+                font-size: 2rem;
+            }
+            
+            .transliteration {
+                font-size: 1.2rem;
+            }
+            
+            .section-title {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="floating-particles" id="particles"></div>
+    
+    <div class="container">
+        <header>
+            <h1 class="title">Vilaakshi Mantra</h1>
+            <div class="divider"></div>
+        </header>
+        
+        <section class="mantra-section">
+            <h2 class="section-title">विलाक्षीमन्त्रः</h2>
+            <div class="sanskrit-text">ॐ हूँ श्रीं ह्रीं विलाक्ष्यै हुँ हुँ फट् स्वाहा ऐं ॥</div>
+            <div class="transliteration">Om Hūṁ Śrīṁ Hrīṁ Vilākṣyai Huṁ Huṁ Phaṭ Svāhā Aiṁ ||</div>
+        </section>
+        
+        <div class="ornament">❖</div>
+        
+        <section class="dhyana-section">
+            <h2 class="section-title">ध्यानम्</h2>
+            <div class="sanskrit-text">चतुर्भुजां महादेवीं नागयज्ञोपवीतिनीम्।<br>
+            महाभीमां करालास्यां सिद्धविद्याधरसेविताम्॥<br><br>
+            
+            मुण्डमालावलीकीर्णां मुक्तकेशीं स्मिताननाम्।<br>
+            एवं ध्यायेन्महादेवीं सर्वकामार्थसिद्धये॥</div>
+            <div class="transliteration">Caturbhujāṁ Mahādevīṁ Nāgayajñopavītinīm |<br>
+            Mahābhīmāṁ Karālāsyāṁ Siddhavidyādharasevitām ||<br><br>
+            
+            Muṇḍamālāvalīkīrṇāṁ Muktakeśīṁ Smitānanām |<br>
+            Evaṁ Dhyāyen Mahādevīṁ Sarvakāmārthasiddhaye ||</div>
+        </section>
+        
+        <div class="footer">
+            Sacred Sanskrit Mantra for Spiritual Practice
+        </div>
+    </div>
+
+    <script>
+        // Create floating particles
+        document.addEventListener('DOMContentLoaded', function() {
+            const particlesContainer = document.getElementById('particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.classList.add('particle');
+                
+                // Random size
+                const size = Math.random() * 8 + 2;
+                particle.style.width = `${size}px`;
+                particle.style.height = `${size}px`;
+                
+                // Random position
+                particle.style.left = `${Math.random() * 100}%`;
+                particle.style.top = `${Math.random() * 100 + 100}%`;
+                
+                // Random animation duration and delay
+                const duration = Math.random() * 20 + 10;
+                const delay = Math.random() * 5;
+                particle.style.animation = `float ${duration}s ${delay}s infinite linear`;
+                
+                particlesContainer.appendChild(particle);
+            }
+        });
+    </script>
+</body>
+</html>
